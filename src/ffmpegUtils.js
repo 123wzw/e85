@@ -1,4 +1,4 @@
-﻿import { FFmpeg, FFFSType } from '@ffmpeg/ffmpeg';
+﻿﻿import { FFmpeg, FFFSType } from '@ffmpeg/ffmpeg';
 import { fetchFile, toBlobURL } from '@ffmpeg/util';
 
 export const LARGE_FILE_THRESHOLD = 100 * 1024 * 1024;
